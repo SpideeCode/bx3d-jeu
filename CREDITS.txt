@@ -1,0 +1,29 @@
+BX3D : Bruxelles, entre amis
+Jeu gratuit fait par un fan. Aucun lien avec les marques, commerces et services publics visibles dans la ville.
+
+DONNÉES DE LA VILLE
+- UrbIS, données ouvertes de la Région de Bruxelles-Capitale (Paradigm), datastore.brussels
+- Données ouvertes de Bruxelles Mobilité et de la commune de Jette
+- © les contributeurs d'OpenStreetMap, licence ODbL, openstreetmap.org/copyright
+- Mapillary (CC BY-SA 4.0), utilisé pour mesurer, aucune photo n'est dans le jeu, mapillary.com
+
+VOITURES (Sketchfab, modèles allégés et adaptés pour le jeu)
+- Volkswagen Golf 7., Car2022, CC BY 4.0, https://sketchfab.com/3d-models/volkswagen-golf-7-364f56c79e9a4bfbb0bfa981b9abb6a3
+- 2008 Citroën C3, tonielpro520, CC BY 4.0, https://sketchfab.com/3d-models/2008-citroen-c3-481b9715750a4800a635092d5b404b15
+- 2023 Renault Clio, tonielpro520, CC BY 4.0, https://sketchfab.com/3d-models/2023-renault-clio-a5fe97bea44040dfa25a7082a54073b0
+- Audi A3 2013 Sportback, Soteynik, CC BY 4.0, https://sketchfab.com/3d-models/audi-a3-2013-sportback-dfd275a27701401b917ef633cf4c4b62
+- Mercedes-Benz A45 AMG 2018, Lexyc16, CC BY-NC 4.0 (usage non commercial), https://sketchfab.com/3d-models/mercedes-benz-a45-amg-2018-9482f251f9c34a6e91d7777db5934cfc
+Licences : creativecommons.org/licenses/by/4.0 et creativecommons.org/licenses/by-nc/4.0
+
+PERSONNAGES
+- Microsoft Rocketbox Avatar Library, licence MIT, © Microsoft Corporation
+
+SONS
+- The Free Firearm Sound Library (CC0) ; Owlish Media Sound Effects (CC0)
+- Freesound, tous en CC0 : Nox_Sound, AndrewAlexander, Daphne_in_Wonderland, audible-edge, jmpeeples, PostProdDog, metrostock99, craigsmith, sagetyrtle, rucisko, kyles, brumbar, simorautiainen, muvee69, FlatHill ; Wikimedia Commons : 15HPanska_Ruttner_Jan
+
+POLICE D'ÉCRITURE
+- Barlow, The Barlow Project Authors, SIL Open Font License 1.1
+
+MOTEUR
+- Unreal® Engine, © Epic Games, Inc. Unreal® est une marque d'Epic Games, Inc. aux États-Unis et ailleurs.
