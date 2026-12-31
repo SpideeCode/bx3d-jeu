@@ -15,10 +15,14 @@ VOITURES (Sketchfab, modèles allégés et adaptés pour le jeu)
 - Mercedes-Benz A45 AMG 2018, Lexyc16, CC BY-NC 4.0 (usage non commercial), https://sketchfab.com/3d-models/mercedes-benz-a45-amg-2018-9482f251f9c34a6e91d7777db5934cfc
 Licences : creativecommons.org/licenses/by/4.0 et creativecommons.org/licenses/by-nc/4.0
 
+MEUBLES ET OBJETS
+- Poly Haven, CC0, polyhaven.com
+
 PERSONNAGES
 - Microsoft Rocketbox Avatar Library, licence MIT, © Microsoft Corporation
 
 SONS
+- Sonniss, GDC Game Audio Bundle (libre de droits dans un jeu) : moteurs, chocs, armes, ambiances
 - The Free Firearm Sound Library (CC0) ; Owlish Media Sound Effects (CC0)
 - Freesound, tous en CC0 : Nox_Sound, AndrewAlexander, Daphne_in_Wonderland, audible-edge, jmpeeples, PostProdDog, metrostock99, craigsmith, sagetyrtle, rucisko, kyles, brumbar, simorautiainen, muvee69, FlatHill ; Wikimedia Commons : 15HPanska_Ruttner_Jan
 
